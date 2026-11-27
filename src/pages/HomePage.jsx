@@ -1,4 +1,5 @@
 import AboutSection from "../components/AboutSection.jsx";
+import CertificatesSection from "../components/CertificatesSection.jsx";
 import ContactSection from "../components/ContactSection.jsx";
 import Hero from "../components/Hero.jsx";
 import JourneySection from "../components/JourneySection.jsx";
@@ -13,6 +14,7 @@ function HomePage() {
       <SkillsSection />
       <ProjectsSection />
       <JourneySection />
+      <CertificatesSection />
       <ContactSection />
     </main>
   );

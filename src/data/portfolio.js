@@ -1,4 +1,6 @@
 import profilePhoto from "../assets/leela-profile.jpeg";
+import learningMongoDbCertificate from "../assets/infosys-leela M.pdf";
+import nodeJsCertificate from "../assets/infosys-leela Node.js.pdf";
 
 export const profile = {
   name: "Vetchangi Sai Leela",
@@ -43,7 +45,25 @@ export const navigationItems = [
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
   { label: "Journey", href: "#journey" },
+  { label: "Certificates", href: "#certificates" },
   { label: "Contact", href: "#contact" },
+];
+
+export const certificates = [
+  {
+    title: "Learning MongoDB",
+    issuer: "Infosys | Springboard",
+    date: "November 20, 2026",
+    credentialUrl: learningMongoDbCertificate,
+    image: null,
+  },
+  {
+    title: "Server-side Programming with Node.js for Beginners",
+    issuer: "Infosys | Springboard",
+    date: "November 19, 2026",
+    credentialUrl: nodeJsCertificate,
+    image: null,
+  },
 ];
 
 export const skillGroups = [

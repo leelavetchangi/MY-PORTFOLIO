@@ -46,7 +46,7 @@ function ContactSection() {
         <div className="contact-content">
           <SectionHeading
             description="Have an idea, an opportunity, or just want to say hello? I’d love to hear from you."
-            eyebrow="05 — GET IN TOUCH"
+            eyebrow="06 — GET IN TOUCH"
             highlight="let’s connect."
             title="Have something in mind?"
           />

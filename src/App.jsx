@@ -30,7 +30,7 @@ function App() {
     if (!("IntersectionObserver" in window)) return undefined;
 
     const revealTargets = document.querySelectorAll(
-      ".hero, .content-section, .project-detail-banner, .project-detail-heading, .project-detail-panel, .project-gallery-item, .project-detail-links",
+      ".hero, .content-section, .project-detail-banner, .project-detail-heading, .project-detail-panel, .project-gallery-item, .project-detail-links, .certificate-card",
     );
     const observer = new IntersectionObserver(
       (entries) => {
